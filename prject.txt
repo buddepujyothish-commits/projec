@@ -1,0 +1,139 @@
+structure 
+
+1. Home Page
+Hero Section
+System Overview
+Login/Register Buttons
+Key Features
+Statistics Dashboard Preview
+Announcements
+Testimonials
+Contact Information
+
+2. About Us
+Institution Overview
+Vision & Mission
+Management Team
+Accreditation & Affiliations
+
+3. User Authentication
+Student Login
+Faculty Login
+Admin Login
+Forgot Password
+Registration (if applicable)
+
+4. Student Portal
+Dashboard
+Profile Summary
+Attendance Status
+Upcoming Exams
+Notifications
+Academic Management
+Course Registration
+Timetable
+Study Materials
+Assignments
+Attendance Records
+Grades & Results
+Financial Management
+Fee Payment
+Fee History
+Receipts
+Communication
+Notices
+Messages
+Feedback
+
+5. Faculty Portal
+Dashboard
+Teaching Schedule
+Pending Tasks
+Announcements
+Academic Functions
+Course Management
+Attendance Entry
+Assignment Management
+Grade Submission
+Exam Scheduling
+Communication
+Student Messaging
+Notice Publishing
+
+6. Administration Portal
+Dashboard
+Institution Statistics
+Recent Activities
+Quick Actions
+Student Management
+Admissions
+Student Records
+Student Promotion
+Transfer Certificates
+Faculty Management
+Faculty Records
+Workload Allocation
+Leave Management
+Course Management
+Departments
+Programs
+Subjects
+Curriculum
+Examination Management
+Exam Scheduling
+Hall Tickets
+Results Processing
+Finance Management
+Fee Structure
+Fee Collection
+Scholarships
+Financial Reports
+HR Management
+Employee Records
+Payroll
+Attendance
+
+7. Library Management
+Book Catalog
+Issue/Return Books
+Fine Management
+Digital Resources
+
+8. Hostel Management
+Room Allocation
+Hostel Attendance
+Fee Management
+Complaints
+
+9. Transport Management
+Vehicle Tracking
+Route Management
+Driver Information
+
+10. Placement Cell
+Company Listings
+Placement Drives
+Student Applications
+Placement Statistics
+
+11. Events & Activities
+Upcoming Events
+Workshops
+Seminars
+Cultural Activities
+
+12. Notice Board
+Academic Notices
+Administrative Notices
+Emergency Announcements
+
+13. Reports & Analytics
+Student Performance Reports
+Attendance Reports
+Financial Reports
+Placement Reports
+
+14. Help & Support
+FAQs
+User Guides
+Raise 

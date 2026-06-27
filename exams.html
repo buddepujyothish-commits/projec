@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exams</title>
+<style>
+  /* Base Setup & AI Cyber Theme Background */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0b0f19 0%, #111827 50%, #1e1b4b 100%);
+    color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Decorative Ambient AI Glows */
+  body::before {
+    content: '';
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.12) 0%, transparent 70%);
+    top: 15%;
+    left: 15%;
+    z-index: 0;
+  }
+
+  body::after {
+    content: '';
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, transparent 70%);
+    bottom: 15%;
+    right: 15%;
+    z-index: 0;
+  }
+
+  /* Glassmorphism Schedule Container */
+  .schedule-container {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 35px 40px;
+    width: 440px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+
+  /* Gradient Heading */
+  h1 {
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #38bdf8, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Futuristic Table Design */
+  table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Creates clean spacing between rows */
+  }
+
+  th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #9ca3af;
+    padding: 10px 15px;
+    text-align: left;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.05);
+  }
+
+  th:last-child {
+    text-align: right;
+  }
+
+  /* Row Backgrounds & Data Styling */
+  td {
+    background: rgba(255, 255, 255, 0.02);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 16px 15px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+  }
+
+  /* Card corner rounding for separated rows */
+  td:first-child {
+    border-left: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px 0 0 12px;
+    color: #ffffff;
+  }
+
+  td:last-child {
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 0 12px 12px 0;
+    text-align: right;
+    font-family: monospace; /* Gives dates a digital/telemetry look */
+    color: #38bdf8; /* Cyber Cyan date text */
+  }
+
+  /* Hover Row Glow & Slide Effect */
+  tr:hover td {
+    background: rgba(168, 85, 247, 0.08);
+    border-color: rgba(168, 85, 247, 0.4);
+    cursor: pointer;
+  }
+
+  tr:hover td:first-child {
+    color: #a855f7; /* Highlights the text purple on hover */
+  }
+</style>
+</head>
+<body>
+
+<div class="schedule-container">
+  <h1>Examination Schedule</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Subject</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>DBMS</td>
+        <td>15-07-2026</td>
+      </tr>
+      <tr>
+        <td>Java</td>
+        <td>18-07-2026</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>

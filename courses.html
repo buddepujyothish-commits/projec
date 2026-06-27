@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses</title>
+<style>
+  /* Base Setup & AI-Themed Background */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0b0f19 0%, #111827 50%, #1e1b4b 100%);
+    color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Futuristic Subtle Decorative Grid/Circles */
+  body::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+    top: 10%;
+    right: 15%;
+    z-index: 0;
+  }
+
+  body::after {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.1) 0%, transparent 70%);
+    bottom: -5%;
+    left: 10%;
+    z-index: 0;
+  }
+
+  /* Glassmorphism Card Container */
+  .container {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 40px;
+    width: 320px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+    position: relative;
+  }
+
+  /* Heading with AI Cyan/Purple Gradient Accent */
+  h1 {
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #38bdf8, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* List Layout Reset */
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  /* AI Glowing List Items */
+  li {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 14px 20px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Decorative bullet replacements */
+  li::before {
+    content: '▪';
+    color: #38bdf8;
+    margin-right: 12px;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+  }
+
+  /* Hover Effects */
+  li:hover {
+    background: rgba(99, 102, 241, 0.1);
+    border-color: rgba(99, 102, 241, 0.4);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(99, 102, 241, 0.2);
+    color: #ffffff;
+  }
+
+  li:hover::before {
+    color: #a855f7;
+  }
+
+  /* Special style for the BSC AI course */
+  li.ai-course {
+    border-color: rgba(168, 85, 247, 0.3);
+    background: linear-gradient(90deg, rgba(168, 85, 247, 0.05), rgba(56, 189, 248, 0.05));
+  }
+  
+  li.ai-course::before {
+    content: '✦';
+    color: #a855f7;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Courses</h1>
+  <ul>
+    <li>BCA</li>
+    <li>BSc</li>
+    <li>BCom</li>
+    <li>BA</li>
+    <li class="ai-course">BSC AI</li>
+  </ul>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance</title>
+<style>
+  /* Base Setup & Cyber/AI Theme Background */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0b0f19 0%, #111827 50%, #1e1b4b 100%);
+    color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Decorative Ambient AI Glows */
+  body::before {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, transparent 70%);
+    top: -10%;
+    left: 10%;
+    z-index: 0;
+  }
+
+  body::after {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.12) 0%, transparent 70%);
+    bottom: -10%;
+    right: 10%;
+    z-index: 0;
+  }
+
+  /* Glassmorphism Dashboard Container */
+  .dashboard-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 35px 40px;
+    width: 480px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+
+  /* Heading Accent */
+  h1 {
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #38bdf8, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Futuristic Table Design */
+  table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px; /* Creates gaps between rows */
+  }
+
+  th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #9ca3af;
+    padding: 10px 15px;
+    text-align: left;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.05);
+  }
+
+  th:last-child {
+    text-align: right;
+  }
+
+  /* Row Backgrounds & Animations */
+  td {
+    background: rgba(255, 255, 255, 0.02);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 14px 15px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+  }
+
+  /* Rounding row corners */
+  td:first-child {
+    border-left: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 10px 0 0 10px;
+    color: #e5e7eb;
+  }
+
+  td:last-child {
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 0 10px 10px 0;
+    text-align: right;
+    font-family: monospace;
+    font-size: 1.1rem;
+  }
+
+  /* Hover Row Glow Effect */
+  tr:hover td {
+    background: rgba(99, 102, 241, 0.08);
+    border-color: rgba(99, 102, 241, 0.3);
+    color: #ffffff;
+    cursor: pointer;
+  }
+
+  /* Tech Status Indicators (AI-determined colors) */
+  .status-high {
+    color: #34d399 !important; /* Cyber Green */
+    text-shadow: 0 0 10px rgba(52, 211, 153, 0.3);
+  }
+
+  .status-good {
+    color: #38bdf8 !important; /* Cyber Cyan */
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+  }
+
+  .status-low {
+    color: #f87171 !important; /* Cyber Red WARNING */
+    text-shadow: 0 0 10px rgba(248, 113, 113, 0.3);
+  }
+</style>
+</head>
+<body>
+
+<div class="dashboard-card">
+  <h1>Attendance</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Student</th>
+        <th>Attendance %</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>A.jairam naidu</td>
+        <td class="status-good">90%</td>
+      </tr>
+      <tr>
+        <td>B.jyothish</td>
+        <td class="status-high">95%</td>
+      </tr>
+      <tr>
+        <td>N.Goutham</td>
+        <td class="status-good">81%</td>
+      </tr>
+      <tr>
+        <td>Karthik Setti</td>
+        <td class="status-good">90%</td>
+      </tr>
+      <tr>
+        <td>G.dhanunjaya</td>
+        <td class="status-low">65%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>
